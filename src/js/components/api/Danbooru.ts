@@ -55,6 +55,13 @@ export class Danbooru {
 
   };
 
+  public static ToolbarOverflow = {
+    update (force?: boolean): void {
+      if (Danbooru.hasModules()) Danbooru.getModules()["ToolbarOverflow"].update(force);
+      else XM.Chrome.execInjectorRequest("Danbooru", "ToolbarOverflow", "update", [force]);
+    },
+  };
+
   public static get Note () {
     if (!Danbooru.hasModules()) throw new Error("Danbooru.Note module is not available.");
     return Danbooru.getModules()["Note"];

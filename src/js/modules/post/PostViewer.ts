@@ -141,6 +141,7 @@ export class PostViewer extends RE6Module {
     translateButton.insertBefore($(".ptbr-resize").first())
       .addClass("st-button kinetic")
       .html("+ Note");
+    Danbooru.ToolbarOverflow.update(true);
 
 
     // Move child/parent indicator, leave others as is, like marked for deletion
