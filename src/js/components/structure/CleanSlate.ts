@@ -78,7 +78,9 @@ export class CleanSlate {
             .attr("id", "paginator-old")
             .appendTo("body");
 
-          $(".content").attr("id", "content").html("");
+          const $content = $(".content").attr("id", "content");
+          $content.children().not("#posts").remove();
+          $("#posts").empty();
         },
       });
     }
