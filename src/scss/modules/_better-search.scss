@@ -99,8 +99,8 @@
         &[hide-page-breaks=true] post-break { display: none; }
     }
 
+    & > div#posts { display: none; }
     &[loading=true] {
-        div#posts { display: none; }
         search-content { display: none; }
     }
     &:not([loading=true]) search-loading { display: none; }
